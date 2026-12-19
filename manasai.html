@@ -89,115 +89,171 @@
 </head>
 <body>
   <main>
-    <p class="meta"><a href="./">All apps</a> · <a href="./tutuaword.html">Tutuaword</a></p>
     <h1>ManasAI Privacy Policy</h1>
+    <p class="meta"><a href="./">All apps</a> · <a href="./tutuaword.html">Tutuaword</a></p>
     <p class="meta">
-      <strong>Effective date:</strong> August 6, 2026<br />
-      <strong>App:</strong> ManasAI (package: <code>com.manaslite</code>)<br />
-      <strong>Developer contact:</strong> <a href="mailto:amit.blr76@gmail.com">amit.blr76@gmail.com</a><br />
+      <strong>Effective date:</strong> December 19, 2026<br />
+      <strong>App:</strong> ManasAI (bundle ID / package <code>com.manaslite</code>), version 3.0.0 and later<br />
+      <strong>Policy page:</strong> <a href="https://amit-tutu22.github.io/privacy-policy/manasai.html">https://amit-tutu22.github.io/privacy-policy/manasai.html</a><br />
+      <strong>Contact:</strong> <a href="mailto:amit.blr76@gmail.com">amit.blr76@gmail.com</a>
     </p>
 
     <div class="summary">
-      <p><strong>Summary:</strong> ManasAI is a <strong>local-first personal memory app</strong>. Your notes, photos, voice recordings, and documents are stored and processed <strong>on your device</strong>. We do <strong>not</strong> operate servers for your content, we do <strong>not</strong> require an account, and we do <strong>not</strong> sell your data or use advertising or analytics SDKs.</p>
-      <p><strong>We do not collect personal data from you.</strong> Nothing you save in ManasAI is transmitted to us.</p>
+      <p>ManasAI is a <strong>local-first personal memory app</strong>. Your notes, photos, voice recordings, documents and AI results are stored and processed <strong>on your device</strong>.</p>
+      <ul>
+        <li><strong>We (the developer) do not collect personal data.</strong> We run no servers for your content, and there is no ManasAI account.</li>
+        <li><strong>No advertising, analytics or crash-reporting SDKs.</strong> We do not sell or share your data, and we do not track you.</li>
+        <li><strong>The AI runs on your phone.</strong> Your memories are never sent to a cloud AI service.</li>
+      </ul>
+      <p>A few things do use the internet, and we list all of them in section 5: model downloads you start, an optional Hugging Face sign-in for one model, and (on Android) usage metrics that Google's ML Kit components send to Google. None of them include your notes, files, questions or answers.</p>
     </div>
 
+    <h2>What changed on December 19, 2026</h2>
+    <ul>
+      <li>Added the optional <strong>Hugging Face sign-in</strong> used to download a gated model (section 6).</li>
+      <li>Explained that <strong>Google ML Kit</strong> text recognition, document scanning and code scanning on Android may send usage metrics to Google, not only Gemini Nano (section 5).</li>
+      <li>Explained <strong>model availability checks</strong> that run when you open the model list (section 5).</li>
+      <li>Added <strong>device backups and moving to a new phone</strong> (section 9).</li>
+      <li>Listed <strong>Usage access</strong> (Manas Pulse, Android) in permissions (section 4).</li>
+      <li>Said what the <strong>support report</strong> contains (section 11).</li>
+      <li>Added <strong>Your rights and choices</strong> (section 14) and a security contact (section 18).</li>
+      <li>ManasAI is now <strong>free</strong>: Premium and in-app purchases were removed in version 3.0.0 (section 5).</li>
+    </ul>
+
     <h2>1. Who this policy applies to</h2>
-    <p>This Privacy Policy describes how ManasAI (the mobile application and its Share Extension and Widget on supported platforms) handles information when you use the app on Android or iOS.</p>
+    <p>This policy describes how <strong>ManasAI</strong>, including its Share Extension, Home Screen widget and shortcuts, handles information when you use the app on iOS or Android.</p>
 
     <h2>2. Information we do not collect</h2>
-    <p>ManasAI is designed so that <strong>we (the developer) never receive your content or personal information</strong>. We do not:</p>
+    <p>ManasAI is designed so that <strong>we (the developer) never receive your content or personal information</strong>. We do <strong>not</strong>:</p>
     <ul>
-      <li>Create user accounts or maintain user profiles on our servers</li>
-      <li>Upload your memories, attachments, transcripts, search queries, or AI answers to our servers</li>
-      <li>Use analytics, advertising, or third-party crash-reporting SDKs that collect your data</li>
+      <li>Create user accounts or keep user profiles on our servers</li>
+      <li>Upload your memories, attachments, transcripts, search queries or AI answers</li>
+      <li>Use analytics, advertising, or third-party crash-reporting SDKs</li>
       <li>Track you across apps or websites</li>
-      <li>Sell or rent your information to third parties</li>
-      <li>Read your SMS messages or call logs (these permissions are not used)</li>
+      <li>Sell, rent or share your information</li>
     </ul>
-    <p>There are <strong>no ManasAI-operated backend servers</strong> that store your vault data.</p>
+    <p>There are <strong>no ManasAI-operated servers</strong> that store your vault data.</p>
 
     <h2>3. Information stored on your device</h2>
-    <p>When you use ManasAI, data is created and kept <strong>locally on your phone or tablet</strong>, including:</p>
     <table>
-      <thead>
-        <tr><th>Type of data</th><th>Purpose</th></tr>
-      </thead>
+      <thead><tr><th>Type of data</th><th>Purpose</th><th>Stored where</th></tr></thead>
       <tbody>
-        <tr><td>Notes, documents, imported files</td><td>Your personal vault</td></tr>
-        <tr><td>Photos and scans you import</td><td>Capture and search</td></tr>
-        <tr><td>Voice recordings</td><td>Brain dumps and on-device transcription</td></tr>
-        <tr><td>Extracted text (OCR, PDF, transcription)</td><td>Search and AI features</td></tr>
-        <tr><td>Search and answer history</td><td>In-app search and answers</td></tr>
-        <tr><td>AI summaries, tags, and tasks</td><td>Organization and recall</td></tr>
-        <tr><td>Embedding vectors</td><td>Semantic search</td></tr>
-        <tr><td>App settings and preferences</td><td>Your choices (theme, language, models)</td></tr>
+        <tr><td>Notes, documents and imported files</td><td>Your personal vault</td><td>App storage on the device</td></tr>
+        <tr><td>Photos and scans you import</td><td>Capture and search</td><td>App storage on the device</td></tr>
+        <tr><td>Voice recordings</td><td>Brain dumps and transcription</td><td>App storage on the device</td></tr>
+        <tr><td>Extracted text (OCR, PDF, transcription)</td><td>Search and AI features</td><td>Encrypted local database</td></tr>
+        <tr><td>Search and answer history</td><td>Search and Ask</td><td>Encrypted local database (answer logs are cleaned up after 90 days)</td></tr>
+        <tr><td>AI summaries, tags and tasks</td><td>Organisation and recall</td><td>Encrypted local database</td></tr>
+        <tr><td>Embedding vectors</td><td>Semantic search</td><td>Encrypted local database</td></tr>
+        <tr><td>Screen-time statistics (Android, optional)</td><td>Manas Pulse insights</td><td>Encrypted local database</td></tr>
+        <tr><td>App settings and an optional display name</td><td>Your choices and the Home greeting</td><td>Device storage</td></tr>
+        <tr><td>Hugging Face sign-in token (optional)</td><td>Downloading a gated model</td><td>Keychain (iOS) / Keystore (Android), this device only</td></tr>
       </tbody>
     </table>
-    <p>Your vault database is encrypted at rest using <strong>SQLCipher</strong>. Encryption keys are stored in the device secure enclave (Keychain on iOS, Keystore on Android).</p>
-    <p>Optional <strong>App lock</strong> uses your device biometrics or passcode. We do not receive or store biometric data.</p>
+    <h3>Encryption</h3>
+    <p>The vault database is encrypted at rest with <strong>SQLCipher</strong>. Its key is kept in the device <strong>Keychain</strong> (iOS) or <strong>Keystore</strong> (Android), is tied to this device, and is never sent to us.</p>
+    <p>Photos, audio and documents are stored in the app's private storage and are protected by the operating system and your <strong>device lock</strong> (passcode, Face ID or fingerprint). They are not separately encrypted by ManasAI.</p>
+    <h3>Optional app lock</h3>
+    <p>If you turn on <strong>App lock</strong>, ManasAI asks for Face ID, Touch ID, fingerprint or your device passcode before showing your vault. Biometric checks are done by your operating system; we never receive biometric data.</p>
 
     <h2>4. Device permissions (optional)</h2>
-    <p>ManasAI requests access only when you use related features, and only to process data on your device:</p>
+    <p>ManasAI asks for a permission <strong>only when you use the related feature</strong>, and uses it only on your device:</p>
     <table>
-      <thead>
-        <tr><th>Permission</th><th>Why it is requested</th></tr>
-      </thead>
+      <thead><tr><th>Permission</th><th>Why it is requested</th></tr></thead>
       <tbody>
         <tr><td>Camera</td><td>Scan documents and receipts into your vault</td></tr>
-        <tr><td>Photos / storage</td><td>Import photos and documents (Android 13+ uses the system photo picker; broad gallery access is not required)</td></tr>
+        <tr><td>Photos</td><td>Import photos and screenshots you choose (Android 13+ uses the system photo picker; no broad gallery access)</td></tr>
         <tr><td>Microphone</td><td>Record voice brain dumps</td></tr>
-        <tr><td>Notifications</td><td>Optional local reminders (Daily Brief, background transcription status)</td></tr>
-        <tr><td>Calendar (optional connector)</td><td>Read-only index of events for personal search; export deadlines you choose</td></tr>
-        <tr><td>Contacts (optional connector)</td><td>Read-only index for personal search</td></tr>
-        <tr><td>Usage access (optional, Android)</td><td>Manas Pulse screen-time insights when you enable it in Settings</td></tr>
+        <tr><td>Face ID / biometrics / passcode</td><td>Optional app lock</td></tr>
+        <tr><td>Calendar (optional)</td><td>Index events for personal search; add deadlines you choose to save</td></tr>
+        <tr><td>Contacts (optional)</td><td>Index names and numbers for personal search (read-only)</td></tr>
+        <tr><td>Reminders (optional, iOS)</td><td>Create reminders from tasks you export</td></tr>
+        <tr><td>Notifications (optional)</td><td>Local reminders such as Daily Brief, and transcription status</td></tr>
+        <tr><td>Usage access (optional, Android)</td><td>Manas Pulse screen-time insights, when you turn it on in Settings</td></tr>
       </tbody>
     </table>
-    <p>You can deny or revoke permissions in device Settings. Connector data can be purged from within the app at any time.</p>
-    <p><strong>We do not request SMS, call log, or background location permissions.</strong></p>
+    <p>ManasAI <strong>does not</strong> request SMS, call log or location permissions.</p>
+    <p>You can deny or revoke any permission in your device Settings; features that don't need it keep working. Calendar, contacts and photo indexes can be purged from inside the app.</p>
 
     <h2>5. Network use</h2>
-    <p>ManasAI works <strong>offline</strong> for core features once content is saved locally.</p>
-    <p>The app may connect to the internet <strong>only when you explicitly start a download</strong>, for example on-device AI or speech models. Downloads use HTTPS from public model hosts (such as Google and Hugging Face). <strong>Your personal content is not included</strong> in those requests.</p>
-    <p>ManasAI does <strong>not</strong> perform background cloud sync of your vault.</p>
-    <p><strong>In-app purchases (optional):</strong> Premium purchases are processed by Google Play or the Apple App Store. Entitlement status is stored locally on your device. We do not operate a payment server and do not receive your vault data as part of billing.</p>
+    <p>Core features work <strong>offline</strong> once content is saved. ManasAI connects to the internet only in these cases:</p>
+    <ol>
+      <li><strong>Model downloads you start.</strong> On-device AI, embedding and speech models, and their vocabulary files, are downloaded over <strong>HTTPS</strong> from public hosts such as <strong>Hugging Face</strong> and <strong>Google</strong>. Requests contain the file address and standard connection data (IP address, app user agent), never your content.</li>
+      <li><strong>Model availability checks.</strong> When you open the model list in Settings, or before a download, the app sends a small request (HTTP <code>HEAD</code>) to the model host to check that the file is reachable. Same data as above; no content.</li>
+      <li><strong>Optional Hugging Face sign-in</strong> (see section 6).</li>
+      <li><strong>Google ML Kit on Android.</strong> Text recognition (OCR), the document scanner and the QR/code scanner use Google's ML Kit through Google Play services. Images and recognised text are processed <strong>on the device</strong>. Google's ML Kit may send <strong>API usage and performance metrics, device and app information</strong> to Google, and may download model updates. This is controlled by Google under its own terms and privacy policy.</li>
+      <li><strong>Gemini Nano on Android (optional).</strong> After you accept the Gemini Nano disclosure, Google's ML Kit Prompt API may send device and app information, installation identifiers, performance metrics, input and output sizes, configured languages and error codes to Google. Your notes, questions, passages and answers stay on the device and are not uploaded as prompt content. If you decline the disclosure, ManasAI does not call this API. We have not independently measured what those Google diagnostics contain beyond Google's documentation.</li>
+    </ol>
+    <p>ManasAI does <strong>not</strong> sync your vault to any cloud, and has no push-notification server.</p>
+    <p><strong>No purchases.</strong> ManasAI is free. It has no in-app purchases, subscriptions, ads or payment processing. (Premium was removed in version 3.0.0; every feature is available to everyone.)</p>
 
-    <h2>6. On-device AI</h2>
-    <p>When you enable smart features and download models, AI processing (summaries, tags, semantic search, answer mode, transcription) runs <strong>entirely on your device</strong>. Your memories are not sent to a cloud AI service operated by ManasAI.</p>
+    <h2>6. Optional Hugging Face sign-in</h2>
+    <p>One optional model (Google Gemma 3 1B) is "gated" by its publisher: Hugging Face only lets signed-in users who accepted its licence download it. If you choose to download it, ManasAI asks you to <strong>sign in with Hugging Face</strong>:</p>
+    <ul>
+      <li>You approve a short code on the Hugging Face website. The app asks only for <code>openid profile gated-repos</code> access (your username, and read access to gated models you were granted).</li>
+      <li><strong>Hugging Face</strong> receives your sign-in, your IP address and which model files you download, under the <a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>. We (the developer) receive none of it.</li>
+      <li>The access token is stored in the Keychain/Keystore <strong>on this device only</strong> and is used only to download model files.</li>
+      <li>Disconnect at any time in Settings → Smart features. <strong>Delete all vault data</strong> also removes it.</li>
+    </ul>
+    <p>The model itself runs fully offline after download. Other models don't need any sign-in.</p>
 
-    <h2>7. Share Extension, Widget, and notifications</h2>
-    <p>Content shared to ManasAI from other apps is staged on your device and imported into your local vault — not sent to us.</p>
-    <p>Widgets and shortcuts open capture actions via on-device deep links.</p>
-    <p>Optional reminders are scheduled locally. No remote push notification server is used for your vault content.</p>
+    <h2>7. On-device AI</h2>
+    <p>When you enable smart features, AI processing (summaries, tags, semantic search, Ask, transcription, OCR) runs <strong>entirely on your device</strong>. Your memories are not sent to a cloud AI service. Model files stay on your device until you delete them or uninstall the app.</p>
 
-    <h2>8. Sharing and export (your choice)</h2>
-    <p>When <strong>you</strong> share or export content, that action uses your device’s normal share sheet or system apps. ManasAI shows a preview before you share. We do not receive what you send to other apps.</p>
-    <p>Encrypted backup files (<code>.manas</code>) are under your control. We cannot access backups you store elsewhere.</p>
+    <h2>8. Share Extension, widget and notifications</h2>
+    <ul>
+      <li><strong>Share Extension:</strong> items you share to ManasAI are staged in a shared app container on your device, then imported into your vault. They are not sent to us.</li>
+      <li><strong>Widget and shortcuts:</strong> open capture actions in the app through on-device links.</li>
+      <li><strong>Notifications:</strong> Daily Brief and Time Machine reminders are scheduled locally on your device. No remote push server is used.</li>
+    </ul>
 
-    <h2>9. Diagnostics</h2>
-    <p>ManasAI may keep a small technical log <strong>on your device only</strong> (for example UI errors) to help you export diagnostics if you choose to share them with the developer for support. This log does <strong>not</strong> include your memory content. Export is manual and user-initiated.</p>
+    <h2>9. Device backups and moving to a new phone</h2>
+    <ul>
+      <li><strong>iPhone:</strong> iCloud or computer (Finder) backups of your iPhone include ManasAI's app data, except downloaded AI models. That means the <strong>encrypted</strong> vault database and your photos, recordings and documents. These backups are stored by Apple under your Apple Account and Apple's encryption. Because the database key never leaves this device, <strong>restoring an iPhone backup onto a different iPhone may not bring back your memories.</strong></li>
+      <li><strong>Android:</strong> ManasAI turns off Android app backup, so your vault is not copied to Google Drive and does not move to a new phone automatically.</li>
+      <li><strong>To move phones safely,</strong> use <strong>Settings → Backup &amp; restore</strong> to create an encrypted <code>.manas</code> backup with a passphrase, store it where you like, and restore it on the new phone. We cannot see or recover these files, or your passphrase.</li>
+    </ul>
 
-    <h2>10. Third-party services</h2>
-    <p>ManasAI does not integrate third-party analytics or advertising SDKs in the app.</p>
-    <p>Google Play and the Apple App Store may collect standard store metrics according to their own policies when you download or update the app.</p>
+    <h2>10. Sharing and export (your choice)</h2>
+    <p>When <strong>you</strong> share or export something (a memory, an AI answer, a backup, or a task sent to Calendar or Reminders), ManasAI uses your device's share sheet or system apps and shows a preview first. We do not receive what you send to other apps.</p>
 
-    <h2>11. Children’s privacy</h2>
-    <p>ManasAI is not directed at children under 13. We do not knowingly collect personal information from anyone. No child data is transmitted to us.</p>
+    <h2>11. Diagnostics and support</h2>
+    <p>ManasAI keeps a <strong>small technical log on your device</strong> (for example, app errors). It never leaves your phone unless you choose <strong>Share a support report</strong>.</p>
+    <p>The report lists app and model status, counts (such as the number of memories) and recent error messages. It does <strong>not</strong> include memory content. An error message can sometimes include a file name. You see the full text in the share sheet before you send it.</p>
+    <p>If you email us, we receive your email address and whatever you write or attach, and use it only to reply. You can ask us to delete that correspondence.</p>
 
-    <h2>12. Data retention and deletion</h2>
-    <p>All vault data remains on your device until you delete it or uninstall the app. You can delete individual memories, purge connector indexes, revoke permissions, or uninstall to remove local data.</p>
+    <h2>12. This policy page</h2>
+    <p>This policy is published at <a href="https://amit-tutu22.github.io/privacy-policy/manasai.html">https://amit-tutu22.github.io/privacy-policy/manasai.html</a> on GitHub Pages. The app only opens it in your browser when you tap Privacy Policy; it sends no vault data there. GitHub may process standard technical data when you visit (such as IP address and browser type) under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 
-    <h2>13. International users</h2>
-    <p>ManasAI processes data locally on your device. No cross-border transfer of your vault content to ManasAI servers occurs because we do not operate such servers.</p>
+    <h2>13. Third-party services</h2>
+    <p>ManasAI integrates <strong>no</strong> third-party analytics, advertising or tracking services. The only third parties the app talks to are those in section 5 and section 6: public model hosts (Hugging Face, Google), Hugging Face sign-in (optional), and Google ML Kit on Android. Each may log standard connection data under its own policy. None receives your vault content from ManasAI.</p>
+    <p>Apple's App Store and Google Play may collect store and device data under their own policies when you download or update the app.</p>
 
-    <h2>14. Changes to this policy</h2>
-    <p>We may update this Privacy Policy from time to time. The effective date at the top will change when we do. Continued use of the app after an update means you accept the revised policy.</p>
+    <h2>14. Your rights and choices</h2>
+    <p>Because your data lives on your device and we hold none of it, you can exercise your rights directly in the app, whenever you like. This covers the rights given by laws such as the EU/UK GDPR, India's Digital Personal Data Protection Act 2023 and US state privacy laws:</p>
+    <ul>
+      <li><strong>Access and portability:</strong> view everything in the app; export an encrypted <code>.manas</code> backup, or share or export individual items.</li>
+      <li><strong>Correction:</strong> edit any memory, title or tag.</li>
+      <li><strong>Deletion:</strong> delete individual memories, clear AI answer history, purge connector indexes, or use <strong>Settings → Privacy &amp; security → Delete all vault data</strong> to erase memories, models, keys and settings on this device. Uninstalling the app also removes its data (subject to device backups you control; see section 9).</li>
+      <li><strong>Withdraw consent:</strong> revoke any permission in system Settings, disconnect Hugging Face, or turn off optional features at any time.</li>
+    </ul>
+    <p>For anything we might hold (only emails you send us), contact us and we will respond within 30 days.</p>
 
-    <h2>15. Contact us</h2>
-    <p>
-      Questions about this Privacy Policy:<br />
-      Email: <a href="mailto:amit.blr76@gmail.com">amit.blr76@gmail.com</a><br />
-    </p>
+    <h2>15. Children's privacy</h2>
+    <p>ManasAI is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect personal information from anyone.</p>
+
+    <h2>16. International users</h2>
+    <p>Your vault is processed on your device. No vault content is transferred to us or to any server we operate.</p>
+
+    <h2>17. Changes to this policy</h2>
+    <p>We may update this policy. The effective date at the top will change, and a summary of what changed will be listed at the top of the policy. We will point out material changes in the app's release notes, and inside the app where practical, before they take effect. We will never start collecting your content without asking you first.</p>
+
+    <h2>18. Contact us</h2>
+    <ul>
+      <li><strong>Privacy questions and requests:</strong> <a href="mailto:amit.blr76@gmail.com">amit.blr76@gmail.com</a></li>
+      <li><strong>Security issues:</strong> email the same address with "Security" in the subject. Please give us reasonable time to fix an issue before disclosing it.</li>
+      <li><strong>This policy online:</strong> <a href="https://amit-tutu22.github.io/privacy-policy/manasai.html">https://amit-tutu22.github.io/privacy-policy/manasai.html</a></li>
+    </ul>
 
     <footer>
       <p>ManasAI · Local-first personal memory · Package <code>com.manaslite</code></p>
